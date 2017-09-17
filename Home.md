@@ -4,7 +4,7 @@
 
 2. JDBC 연동
 - @MapperScan
-- SqlSessionFactory OR sqlSessionTemplate
+- SqlSessionFactory OR SqlSessionTemplate
 - application.properties
 
 3. 
