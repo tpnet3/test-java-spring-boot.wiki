@@ -6,5 +6,7 @@
 - @MapperScan
 - SqlSessionFactory OR SqlSessionTemplate
 - application.properties
+- SomeMapper.java
 
+3. jUnit
 3. 
